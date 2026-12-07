@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>YN Scribe: Start Here</title>
+<style>
+  body { font: 16px/1.55 -apple-system, "Segoe UI", system-ui, sans-serif; color: #1b2430; max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h1 { color: #0b2a52; font-size: 1.9rem; margin: 0 0 .25rem; }
+  h2 { color: #0b2a52; font-size: 1.25rem; margin: 2.2rem 0 .5rem; padding-bottom: .25rem; border-bottom: 2px solid #d7dee8; }
+  h3 { font-size: 1.05rem; margin: 1.4rem 0 .4rem; }
+  .lead { font-size: 1.1rem; color: #3b4a5c; margin-top: 0; }
+  .box { background: #f2f6fb; border-left: 4px solid #0b2a52; padding: .75rem 1rem; margin: 1rem 0; }
+  .warn { background: #fff7e6; border-left-color: #b26a00; }
+  ol li, ul li { margin: .3rem 0; }
+  code, kbd { font: .9em ui-monospace, Menlo, Consolas, monospace; background: #eef1f5; padding: .1em .35em; border-radius: 3px; }
+  kbd { border: 1px solid #c8ced8; }
+  table { border-collapse: collapse; width: 100%; margin: .5rem 0; }
+  th, td { text-align: left; padding: .45rem .6rem; border-bottom: 1px solid #e1e6ee; vertical-align: top; }
+  th { background: #f2f6fb; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  @media (max-width: 700px) { .two { grid-template-columns: 1fr; } }
+  footer { margin-top: 3rem; color: #6b7686; font-size: .9rem; }
+</style>
+</head>
+<body>
+
+<h1>YN Scribe</h1>
+<p class="lead">FITREPs, EVALs and CHIEFEVALs in your web browser. There's nothing to install: the whole program is one file, <b>YNScribe.html</b>, and it works without an internet connection.</p>
+
+<div class="box">
+  <b>Use Microsoft Edge or Google Chrome.</b> Both are on most Navy and personal computers. In those two, <b>Save</b> writes straight back to your file. Other browsers (Safari, Firefox) work, but every Save downloads a new copy instead.
+</div>
+
+<h2>1. Set it up</h2>
+
+<div class="two">
+<div>
+<h3>Windows</h3>
+<ol>
+  <li>Right-click the zip file and choose <b>Extract All…</b>, then <b>Extract</b>. Don't open YNScribe.html from inside the zip: Windows runs a temporary copy that it may delete later.</li>
+  <li>Move the extracted <b>YN-Scribe</b> folder somewhere you'll find it again, such as <b>Documents</b> or a share drive.</li>
+  <li>Right-click <b>YNScribe.html</b> and choose <b>Open with</b> → <b>Microsoft Edge</b>.</li>
+  <li>For a desktop shortcut, right-click YNScribe.html and choose <b>Send to</b> → <b>Desktop (create shortcut)</b>. On Windows 11, choose <b>Show more options</b> first.</li>
+</ol>
+<p>If Edge already opens .html files on your computer (it does by default), you can just double-click YNScribe.html.</p>
+</div>
+<div>
+<h3>Mac</h3>
+<ol>
+  <li>Double-click the zip file. The Mac unzips it into a <b>YN-Scribe</b> folder next to it.</li>
+  <li>Move that folder somewhere you'll find it again, such as <b>Documents</b>.</li>
+  <li>Control-click (or right-click) <b>YNScribe.html</b> and choose <b>Open With</b> → <b>Google Chrome</b> or <b>Microsoft Edge</b>.</li>
+  <li>To keep it handy, drag YNScribe.html to the right side of the Dock, or bookmark the page in Chrome or Edge.</li>
+</ol>
+<p>Safari opens it too if you double-click, but then Save downloads a copy each time.</p>
+</div>
+</div>
+
+<p>When it opens you'll see the YN Scribe toolbar. The page is now running entirely on your computer.</p>
+
+<h2>2. Get your reports in</h2>
+<table>
+  <tr><th>If you have…</th><th>Do this</th></tr>
+  <tr><td>A NAVFIT98A database (<code>.accdb</code>)</td><td>Click <b>Import…</b> and pick it, or drag it onto the page. NAVFIT98A's file isn't changed.</td></tr>
+  <tr><td>A YN Scribe file (<code>.ynscribe</code>, or an older <code>.navfit</code>)</td><td>Click <b>Open…</b> and pick it, or drag it onto the page.</td></tr>
+  <tr><td>Nothing yet</td><td>Click <b>New report</b>.</td></tr>
+</table>
+
+<h2>3. Save your work</h2>
+<ul>
+  <li>Click <b>Save</b> (<kbd>Ctrl</kbd>+<kbd>S</kbd> on Windows, <kbd>⌘</kbd>+<kbd>S</kbd> on a Mac). The first time, choose where to keep the <code>.ynscribe</code> file. After that, Save writes to the same file without asking.</li>
+  <li>The first time you save, Edge or Chrome asks whether the page may edit the file. Choose <b>Allow</b>, or <b>Allow on every visit</b>.</li>
+  <li>Keep your <code>.ynscribe</code> file where you keep your other records, and back it up. <b>Your reports live only in that file</b>: YN Scribe doesn't keep a copy in the browser.</li>
+  <li>If you close the tab with unsaved changes, YN Scribe warns you first.</li>
+</ul>
+
+<h2>4. Print</h2>
+<p>Click <b>Print / PDF…</b> (<kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>P</kbd>) to see your reports on the official NAVPERS forms. From there you can print them or download a PDF. Check <b>Mask SSNs</b> for a working copy you can share.</p>
+
+<h2>Privacy</h2>
+<p>YN Scribe never connects to the internet. The page tells the browser to block every network request, so your reports leave your computer only in files you save yourself.</p>
+
+<h2>Updating to a new version</h2>
+<p>Replace the old YNScribe.html with the new one. Your <code>.ynscribe</code> files aren't touched and open in the new version. The version and build date are at the bottom right of the page.</p>
+
+<h2>Check that your copy is genuine</h2>
+<p>The zip includes <b>YNScribe.html.sha256</b>, which holds the file's fingerprint. To check YNScribe.html matches it:</p>
+<ul>
+  <li><b>Windows:</b> in the YN-Scribe folder, click the address bar, type <code>cmd</code> and press Enter, then run <code>certutil -hashfile YNScribe.html SHA256</code></li>
+  <li><b>Mac:</b> open Terminal, type <code>shasum -a 256 </code> (with a space), drag YNScribe.html into the window and press Return.</li>
+</ul>
+<p>The long number it prints should match the one in YNScribe.html.sha256. Capital and small letters don't matter. If the numbers differ, don't use that copy.</p>
+
+<h2>If something goes wrong</h2>
+<table>
+  <tr><th>Problem</th><th>Fix</th></tr>
+  <tr><td>It opens in the wrong browser.</td><td>Right-click (Mac: Control-click) YNScribe.html, choose <b>Open with</b>, and pick Edge or Chrome.</td></tr>
+  <tr><td>Every Save downloads a new file.</td><td>You're in a browser other than Edge or Chrome. Open YNScribe.html with Edge or Chrome instead.</td></tr>
+  <tr><td>"This database is password-protected."</td><td>NAVFIT98A databases aren't encrypted. Remove the password in Microsoft Access, then import again.</td></tr>
+  <tr><td>Save says it can't write the file.</td><td>The file may be read-only or open in another program, or the share drive may be offline. Use <b>Save As…</b> to save somewhere else.</td></tr>
+</table>
+
+<footer>YN Scribe is not an official Navy product and is not affiliated with or endorsed by the U.S. Navy or the Department of Defense. Its checks follow NAVFIT98A and BUPERSINST 1610.10 to help catch mistakes, but they are not an official certification. Check each report before you submit it.</footer>
+</body>
+</html>

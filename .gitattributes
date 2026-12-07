@@ -1,0 +1,11 @@
+# Keep text files LF everywhere (the Windows CI checkout included) and never
+# touch the form templates, sample databases or images.
+* text=auto eol=lf
+*.pdf binary
+*.accdb binary
+*.mdb binary
+*.png binary
+*.bmp binary
+*.ico binary
+*.exe binary
+*.dll binary

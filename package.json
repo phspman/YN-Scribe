@@ -1,0 +1,14 @@
+{
+  "name": "ynscribe",
+  "private": true,
+  "workspaces": [
+    "packages/core",
+    "apps/ynscribe-web"
+  ],
+  "scripts": {
+    "test": "npm test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "dev": "npm run dev -w ynscribe-web",
+    "build": "npm run build -w ynscribe-web"
+  }
+}

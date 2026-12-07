@@ -1,0 +1,44 @@
+name: Release
+
+# Push a tag like v0.1.0 (matching apps/ynscribe-web/package.json) to publish
+# YN-Scribe-<version>.zip, for users, as a GitHub Release.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Build and publish the user zip
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      # Builds YNScribe.html (checked offline and self-contained), then zips it with
+      # "Start Here.html". Fails if the tag doesn't match the package version.
+      - run: npm run package -w ynscribe-web
+        env:
+          RELEASE_TAG: ${{ github.ref_name }}
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          VERSION="${TAG#v}"
+          cd apps/ynscribe-web/release-out
+          cat > notes.md <<NOTES
+          YN Scribe ${VERSION}. Download **YN-Scribe-${VERSION}.zip**, extract it and open **Start Here.html** for setup on Windows and Mac.
+
+          SHA-256 of YNScribe.html: \`$(cut -d' ' -f1 YN-Scribe/YNScribe.html.sha256)\`
+          NOTES
+          gh release create "$TAG" "YN-Scribe-${VERSION}.zip" "YN-Scribe-${VERSION}.zip.sha256" \
+            --title "YN Scribe ${VERSION}" --notes-file notes.md

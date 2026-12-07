@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Typecheck, unit tests, build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      # Fails unless YNScribe.html is one self-contained, offline file (scripts/verify-dist.mjs).
+      - run: npm run build
+      - uses: actions/upload-artifact@v5
+        with:
+          name: YNScribe.html
+          path: |
+            apps/ynscribe-web/dist/YNScribe.html
+            apps/ynscribe-web/dist/YNScribe.html.sha256
+          if-no-files-found: error
+          retention-days: 30
+
+  edge:
+    name: End-to-end in Edge on Windows (file://)
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      # Builds YNScribe.html, then drives it from file:// in the runner's Microsoft Edge.
+      - run: npm run test:edge -w ynscribe-web

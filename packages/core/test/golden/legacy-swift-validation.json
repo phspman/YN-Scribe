@@ -1,0 +1,232 @@
+{
+  "chief-test.json" : {
+    "imported" : 1,
+    "reports" : [
+      {
+        "issues" : [
+          "error:occ.missing",
+          "error:partial.tooMany",
+          "error:req.billet",
+          "error:req.command",
+          "error:req.pfa",
+          "error:req.promoStatus",
+          "error:req.rate",
+          "error:req.uic",
+          "error:rs.grade",
+          "error:rs.last",
+          "error:type.missing",
+          "warning:req.ssn",
+          "warning:rs.ssn",
+          "warning:rs.title",
+          "warning:rs.uic"
+        ],
+        "lastName" : "TEST",
+        "reportID" : 2
+      }
+    ],
+    "skipped" : 1
+  },
+  "fitrep-roster-converted.json" : {
+    "imported" : 12,
+    "reports" : [
+      {
+        "issues" : [
+
+        ],
+        "lastName" : "ASPEN",
+        "reportID" : 3
+      },
+      {
+        "issues" : [
+
+        ],
+        "lastName" : "BIRCHWOOD",
+        "reportID" : 4
+      },
+      {
+        "issues" : [
+
+        ],
+        "lastName" : "CEDAR",
+        "reportID" : 5
+      },
+      {
+        "issues" : [
+
+        ],
+        "lastName" : "DOGWOOD",
+        "reportID" : 6
+      },
+      {
+        "issues" : [
+          "error:partial.tooMany"
+        ],
+        "lastName" : "ELMWOOD",
+        "reportID" : 7
+      },
+      {
+        "issues" : [
+          "error:partial.tooMany"
+        ],
+        "lastName" : "HOLT",
+        "reportID" : 8
+      },
+      {
+        "issues" : [
+
+        ],
+        "lastName" : "OAK",
+        "reportID" : 9
+      },
+      {
+        "issues" : [
+
+        ],
+        "lastName" : "PINE",
+        "reportID" : 10
+      },
+      {
+        "issues" : [
+
+        ],
+        "lastName" : "SYCAMOREWOOD",
+        "reportID" : 11
+      },
+      {
+        "issues" : [
+          "error:partial.tooMany"
+        ],
+        "lastName" : "ALDER",
+        "reportID" : 12
+      },
+      {
+        "issues" : [
+          "error:partial.tooMany"
+        ],
+        "lastName" : "JUNIPER",
+        "reportID" : 13
+      },
+      {
+        "issues" : [
+          "error:nob.career",
+          "error:type.multi"
+        ],
+        "lastName" : "LIND",
+        "reportID" : 14
+      }
+    ],
+    "skipped" : 1
+  },
+  "fitrep-roster.json" : {
+    "imported" : 12,
+    "reports" : [
+      {
+        "issues" : [
+
+        ],
+        "lastName" : "ASPEN",
+        "reportID" : 2
+      },
+      {
+        "issues" : [
+
+        ],
+        "lastName" : "BIRCHWOOD",
+        "reportID" : 3
+      },
+      {
+        "issues" : [
+
+        ],
+        "lastName" : "CEDAR",
+        "reportID" : 4
+      },
+      {
+        "issues" : [
+
+        ],
+        "lastName" : "DOGWOOD",
+        "reportID" : 5
+      },
+      {
+        "issues" : [
+          "error:partial.tooMany"
+        ],
+        "lastName" : "ELMWOOD",
+        "reportID" : 6
+      },
+      {
+        "issues" : [
+          "error:partial.tooMany"
+        ],
+        "lastName" : "HOLT",
+        "reportID" : 7
+      },
+      {
+        "issues" : [
+
+        ],
+        "lastName" : "OAK",
+        "reportID" : 8
+      },
+      {
+        "issues" : [
+
+        ],
+        "lastName" : "PINE",
+        "reportID" : 9
+      },
+      {
+        "issues" : [
+
+        ],
+        "lastName" : "SYCAMOREWOOD",
+        "reportID" : 10
+      },
+      {
+        "issues" : [
+          "error:partial.tooMany"
+        ],
+        "lastName" : "ALDER",
+        "reportID" : 11
+      },
+      {
+        "issues" : [
+          "error:partial.tooMany"
+        ],
+        "lastName" : "JUNIPER",
+        "reportID" : 12
+      },
+      {
+        "issues" : [
+          "error:nob.career",
+          "error:type.multi"
+        ],
+        "lastName" : "LIND",
+        "reportID" : 57
+      }
+    ],
+    "skipped" : 0
+  },
+  "folder-fitrep.json" : {
+    "imported" : 1,
+    "reports" : [
+      {
+        "issues" : [
+          "warning:req.ssn",
+          "warning:rs.ssn"
+        ],
+        "lastName" : "SAMPLE",
+        "reportID" : 1
+      }
+    ],
+    "skipped" : 0
+  },
+  "placeholder-row.json" : {
+    "imported" : 0,
+    "reports" : [
+
+    ],
+    "skipped" : 1
+  }
+}
